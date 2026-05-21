@@ -1,0 +1,19 @@
+n = int(input("Nhap so phan tu n: "))
+
+a = []
+for i in range(n):
+    x = int(input(f"Nhap x[{i}]: "))
+    a.append(x)
+
+tong_chan = 0
+
+for x in a:
+    if x % 2 == 0:
+        tong_chan += x
+
+print("Tong cac phan tu chan la:", tong_chan)
+
+if tong_chan % 7 == 0 and tong_chan < 200:
+    print("Tong chia het cho 7 va nho hon 200")
+else:
+    print("Tong khong thoa man dieu kien")
